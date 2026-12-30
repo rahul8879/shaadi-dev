@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaadi.dev | Wedding Planner</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/"><span class="mark">S</span> shaadi<span class="accent">.dev</span></a>
+  <div class="workspace"><small>WEDDING WORKSPACE</small><strong>Anvi & Aarav</strong><span>13 February 2027</span></div>
+  <nav id="nav" aria-label="Wedding planner">
+    <button data-view="dashboard" class="active">Overview</button>
+    <button data-view="guests">Guests</button><button data-view="rsvps">RSVPs</button>
+    <button data-view="vendors">Vendors</button><button data-view="budget">Budget</button>
+    <button data-view="seating">Seating</button><button data-view="events">Events</button>
+  </nav>
+  <a class="api" href="/docs" target="_blank" rel="noopener">API documentation ↗</a>
+</aside>
+<main>
+<header><div><p class="eyebrow">Wedding planning</p><h1 id="page-title">Overview</h1><p id="page-desc">Everything in one place, for your big day.</p></div><div class="live-pill"><span></span> Demo workspace</div></header>
+<div id="message" role="status" hidden></div>
+<section id="content" aria-live="polite"></section>
+</main>
+<dialog id="editor"><form id="record-form"><div class="dialog-head"><h2 id="form-title">New record</h2><button type="button" id="close" aria-label="Close">×</button></div><div id="fields"></div><div class="dialog-actions"><button type="button" id="cancel" class="secondary">Cancel</button><button type="submit" class="primary">Save</button></div><p id="form-error" role="alert"></p></form></dialog>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>
